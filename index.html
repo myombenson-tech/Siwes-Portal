@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>SIWES Portal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <?php include 'backend.php'; ?>
+    <header>
+        <strong>
+            <center>
+                <h1>SIWES Placement Form (2026/2027)</h1>
+            </center>
+        </strong>
+    </header><br><br><br><br><br><br><br><br>
+    <center>
+        <div id="overall">
+            <div id="left">
+                <h1><strong>
+                        <center>Navigate</center>
+                    </strong></h1>
+                <div id="left-buttons">
+                    <button type="button">Registration Form</button>
+                    <button type="button">Update Form</button>
+                    <button type="button">View Details</button>
+                </div>
+
+
+            </div>
+
+            <center>
+                <form method="post" action="backend.php">
+                    <div id="Form">
+                        <center>
+                            <h1>Fill in the Details</h1>
+                        </center>
+                        <center>
+                        <fieldset>
+                            <strong>Note: Ensure to fill details correctly before submission!</strong>
+                        </fieldset>
+                        </center>
+                        <br>
+
+                        <center>
+                            <h2><strong>Personnal Details</strong></h2>
+                        </center>
+                        <label for="name"><strong>FullName:</strong></label><br>
+                        <input type="text" name="name" id="name" placeholder="Surname First" /><br>
+                        <label for="email"><strong>Email:</strong></label>
+                        <br>
+                        <input type="email" id="email" name="email" placeholder="example@gmail.com" />
+                        <br>
+                        <label for="phone"><strong>GSM:</strong></label><br>
+                        <input type="number" name="gsm" id="gsm" placeholder="+234 00 000 0000" /><br>
+                        <label for="address"><strong>Address:</strong></label><br>
+                        <input type="text" name="address" id="address" placeholder="No. 5 Ijaku Street, Makurdi" /><br>
+                        <label for="matric"><strong>Reg. No:</strong></label><br>
+                        <input type="text" name="matric" id="matric" placeholder="11/23432/UE" /><br><br>
+                        <p>
+                            <center><strong>
+                                    <h2>Bank Details</h2>
+                                </strong></center><br>
+                            <label for="bank"><strong>Bank Name:</strong></label><br>
+                            <input type="text" name="bank" id="bank" placeholder="Access Bank" /><br>
+                            <label for="acc-number"><strong>Account Number:</strong></label><br>
+                            <input type="number" name="acc-number" id="acc-number" placeholder="000 000 0000" /><br>
+                            <label for="acc-name"><strong>Account Name:</strong></label><br>
+                            <input type="text" name="acc-name" id="acc-name" placeholder="Danji Anju Haruna" /><br>
+                            <label for="sort"><strong>Sort Code:</strong></label><br>
+                            <input type="number" name="sort" id="sort" placeholder="05433324484" /><br>
+                        </p>
+                        <p>
+                            <center><strong>
+                                    <h2>I.T Details</h2>
+                                </strong></center>
+                            <label for="place"><strong>Place of Attachment:</strong></label><br>
+                            <input type="text" name="place" id="place" placeholder="Company Name" /><br>
+                            <label for="area"><strong>Area of Interest:</strong></label><br>
+                            <select>
+                                <option class="ze">---Select---</option>
+                                <option value="mr">Maintainace and Repair</option>
+                                <option value="cb">Cyber Security</option>
+                                <option value="wd">Web Development</option>
+                                <option value="ja">Java EE/SE</option>
+                                <option value="pl">PHP Laravel</option>
+                                <option value="da">Data Analysis</option>
+                                <option value="py">Python</option>
+                                <option value="mr">Other Software Development</option>
+                            </select><br>
+                            <label for="level"><strong>Level:</strong></label><br>
+                            <select>
+                                <option class="ze">---Select---</option>
+                                <option value="tw">300L</option>
+                                <option value="th">400L</option>
+                            </select><br>
+                            <label for="dept"><strong>Department:</strong></label><br>
+                            <select>
+                                <option class="ze">---Select---</option>
+                                <option value="se">Software Engineering</option>
+                                <option value="cs">B.Sc Computer Science</option>
+                                <option value="st">B.Sc Statistics</option>
+                                <option value="ph">B.Sc Physics</option>
+                                <option value="ed">B.Sc (EDU) Computer Science</option>
+                            </select>
+                        </p><br>
+                        <div id="buttons">
+                            <button type="submit"
+                                onclick="alert('Are you sure you provided the correct details?')">Submit Form</button>
+                            <button type="reset">Cancel</button>
+                        </div>
+                    </div>
+                </form>
+            </center><br>
+        </div>
+    </center>
+    <br><br><br><br>
+    <div id="bottom">
+        <h3>
+            <center>&copy; 2026, Courage@Tech</center>
+        </h3>
+    </div>
+</body>
+
+</html>
